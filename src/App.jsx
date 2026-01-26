@@ -15,7 +15,7 @@ const Footer = () => (
       <a href="https://www.linkedin.com/in/nidhisha99/" target="_blank" rel="noopener noreferrer" className="social-icon"><Linkedin /></a>
       <a href="mailto:nidhisha.kira99@gmail.com" className="social-icon"><Mail /></a>
     </div>
-    <p>&copy; 2026 Nidhisha. Built with React & Three.js.</p>
+    <p>&copy; 2026 Nidhisha.</p>
   </footer>
 );
 
@@ -53,7 +53,7 @@ function App() {
                 Aspiring Digital Artist with a strong foundation in Fine Arts (BFA). Passionate about blending traditional art principles with modern digital tools like 3D Modeling, UI/UX, and Motion Design.
               </p>
               <div className="hero-cta">
-                <a href="/nidhi_resume.pdf" download className="btn btn-primary">
+                <a href="/nidhi_sha_resume.pdf" download className="btn btn-primary">
                   Download Resume <ArrowRight size={20} />
                 </a>
                 <a href="#contact" className="btn btn-outline">
